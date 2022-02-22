@@ -12,7 +12,7 @@ const res = new AWS.S3({
 - Similar with case `Key: '../camera-transfer-server/tel1.jpeg'`, it just throw BadRequest. Correct way will be
 ```
   Bucket: 'teltonika-videos',
-  Key: '../camera-transfer-server/tel1.jpeg',
+  Key: 'camera-transfer-server/tel1.jpeg',
   ACL: 'public-read',
   ContentType: 'image/jpeg',
   Body: ReadStream {...
